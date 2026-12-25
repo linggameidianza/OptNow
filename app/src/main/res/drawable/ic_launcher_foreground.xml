@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Ring track: total storage -->
+    <path
+        android:pathData="M54,30.5 A23.5,23.5 0 1 1 53.99,30.5 Z"
+        android:strokeWidth="7"
+        android:strokeColor="#4DFFFFFF" />
+    <!-- Ring: used storage, also the "O" of OptNow -->
+    <path
+        android:pathData="M54,30.5 A23.5,23.5 0 1 1 30.5,54"
+        android:strokeWidth="7"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" />
+    <!-- Bolt: "Now" -->
+    <path
+        android:fillColor="#FFFFD54F"
+        android:pathData="M57,40.5 L45.5,56 L52.6,56 L50.8,67.5 L62.5,51.8 L55.3,51.8 Z"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFD54F"
+        android:strokeLineJoin="round" />
+</vector>

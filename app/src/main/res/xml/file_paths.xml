@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Only shared storage (/storage/...) may be shared with other apps.
+    Private app folders (/data/...) are not included.
+-->
+<paths>
+    <!-- Internal storage: /storage/emulated/0 -->
+    <external-path name="internal" path="." />
+    <!-- SD card / USB OTG: /storage/XXXX-XXXX -->
+    <root-path name="storage" path="storage/" />
+</paths>
